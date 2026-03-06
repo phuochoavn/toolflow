@@ -1,0 +1,25 @@
+# Browser profile (chứa Google session — BẢO MẬT)
+browser_data/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.spec
+
+# Ảnh người dùng
+Images/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini

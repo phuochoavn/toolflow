@@ -1,0 +1,75 @@
+# ============================================================
+# Google Flow Selectors — Verified March 2026
+# Mỗi selector có primary (ưu tiên) và fallback (dự phòng).
+# ============================================================
+
+# Trang chủ
+new_project:
+  primary: 'button:has-text("Dự án mới")'
+  fallback: 'button:has-text("New project")'
+
+# Upload ảnh — ẩn input file (bypass UI menu)
+hidden_file_input:
+  primary: 'input[type="file"][accept="image/*"]'
+  fallback: 'input[type="file"]'
+
+# Upload ảnh — UI menu
+top_right_plus:
+  primary: 'button:has-text("Thêm nội dung nghe nhìn")'
+  fallback: 'button[aria-label="Add media"]'
+
+upload_menu_item:
+  primary: 'button[role="menuitem"]:has-text("Tải hình ảnh lên")'
+  fallback: 'button[role="menuitem"]:has-text("Upload image")'
+
+# Input bar
+input_bar_plus:
+  primary: 'button:has(i:text("add_2"))'
+  fallback: 'button[aria-label="Add"]'
+
+textbox:
+  primary: 'div[role="textbox"]'
+  fallback: '[contenteditable="true"]'
+
+send_button:
+  primary: 'button:has(i:text("arrow_forward"))'
+  fallback: 'button[aria-label="Send"]'
+
+# Settings panel
+settings_trigger:
+  primary: 'button:has-text("Nano Banana")'
+  fallback: 'button[class*="model-select"]'
+
+tab_image:
+  primary: 'button[id*="trigger-IMAGE"]'
+  fallback: 'button:has-text("IMAGE")'
+
+tab_video:
+  primary: 'button[id*="trigger-VIDEO"]'
+  fallback: 'button:has-text("VIDEO")'
+
+portrait:
+  primary: 'button[id*="trigger-PORTRAIT"]'
+  fallback: 'button:has-text("PORTRAIT")'
+
+batch_x1:
+  primary: 'button:has-text("x1")'
+  fallback: 'button[data-value="1"]'
+
+# Download
+download_button:
+  primary: 'button:has-text("Tải xuống")'
+  fallback: 'button:has-text("Download")'
+
+download_720p:
+  primary: 'div[role="menuitem"]:has-text("720p")'
+  fallback: '[role="menuitem"]:has-text("720")'
+
+# Kết quả
+result_image:
+  primary: 'img[src*="googleusercontent"]'
+  fallback: 'img[class*="result"]'
+
+result_video:
+  primary: 'video, [class*="video-player"]'
+  fallback: 'video'
